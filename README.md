@@ -3,6 +3,7 @@ Guía de Ejercicios – Patrones de Diseño en PHP
 Proyecto en php que contiene 4 ejercicios sobre los patrones de diseño en PHP. Cada ejercicio incluye una interfaz y estan crados deacuerdo a lo que se pide
 Estructura del proyecto
 
+...
 patrones_php_interactivo_v2/
  ├── css/
  │    └── style.css
@@ -16,7 +17,7 @@ patrones_php_interactivo_v2/
  │    └── index.php
  └── ejercicio4_strategy/
       └── index.php
-      
+ ...     
 ## Descripción de los ejercicios
 
 ### Ejercicio 1 — Factory
